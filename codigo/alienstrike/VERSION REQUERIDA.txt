@@ -1,0 +1,29 @@
+﻿ENTRADA · DATOS ORIGINALES DE WINDOWS
+Alien Strike - Blasting the Intruders · 0.9.7 · PC x64 · Unity 2022.3.62f2 con Mono
+Adaptador Dani · R3 · En pruebas
+
+Este ZIP contiene el adaptador, los preparadores y las bibliotecas de compatibilidad. Necesitas tu propia instalación de PC de la revisión indicada. Se comprueban los archivos por SHA-256 antes de convertirlos.
+
+INSTALACIÓN
+1. Descomprime el ZIP en ports. Mantén juntos «Alien Strike - Blasting the Intruders.sh» y la carpeta «alienstrike».
+2. Copia estas carpetas de la misma instalación de PC conservando sus nombres y su estructura.
+   alienstrike/gamedata/Alien Strike - Blasting the Intruders_Data/
+   alienstrike/gamedata/MonoBleedingEdge/etc/
+   Usa una ruta corta si preparas en Windows. Conserva al menos 4 GiB libres adicionales para trabajar.
+3. Abre el juego en Ports para iniciar la preparación. Select + Start permite cancelar durante la instalación. Al volver a abrir se reutilizan las etapas terminadas. Los errores de instalación se registran en alienstrike/reports/instalacion.log.
+4. También puedes ejecutar «Preparar en Windows.cmd» dentro de alienstrike y copiar el lanzador y la carpeta completa a ports. El preparador conserva los originales. Cuando compruebes que funciona, puedes retirar la copia de gamedata y guardar el original en tu PC. Conserva siempre game y saves.
+
+La primera preparación necesita Internet para extraer los componentes oficiales de Unity. Para prepararlo sin conexión, coloca también estos dos instaladores en la raíz de gamedata, con sus nombres originales y sin ejecutarlos.
+https://download.unity3d.com/download_unity/7670c08855a9/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-2022.3.62f2.exe
+https://download.unity3d.com/download_unity/7670c08855a9/Windows64EditorInstaller/UnitySetup64-2022.3.62f2.exe
+
+ACTUALIZACIÓN DESDE R2
+Si ya tienes la edición PC 0.9.7 preparada con el adaptador R2, descomprime encima y conserva game y saves. Deja 700 MB libres para la actualización. Abre desde Ports o ejecuta Preparar en Windows.cmd. Se actualiza la biblioteca de la interfaz sin volver a pedir los originales.
+
+PANTALLA Y CONTROLES
+En la R36S normal y otras pantallas 4:3, el port expande la imagen completa hasta los cuatro bordes sin recortar la escena. Los elementos se ven más altos que en el formato original 16:9. En la R36S Max con panel cuadrado de 720 × 720 se conserva el formato 16:9 centrado con franjas arriba y abajo. La interfaz se dibuja a 640 × 360 con un ajuste de nitidez para las letras. Con el HUD en una capa independiente, el escenario mantiene su escala de 480 × 270. Pulsa START en el título. Usa la cruceta o el stick izquierdo para moverte, el botón inferior para confirmar y saltar y el botón izquierdo de la botonera frontal para disparar. R3 muestra y oculta los FPS medidos. El contador comienza oculto en cada sesión. El límite configurado es de 60 FPS.
+
+COMPATIBILIDAD Y GUARDADO
+Necesitas Linux AArch64 con ejecución de ARMhf, gráficos GLES 3 compatibles y los controles de PortMaster. El preparador y su pantalla de progreso usan bibliotecas de 64 bits. El juego usa Unity Mono ARMv7 y bibliotecas de 32 bits. Se incluye el perfil gráfico de ArkOS4Clone 20261008 para el RK3326 con Mali 11.7. Las bibliotecas privadas permanecen dentro del port. El arranque físico en esa tarjeta, la conversión completa en consola y las fases posteriores a la primera quedan pendientes de verificación.
+
+Conserva alienstrike/saves al actualizar para mantener tus partidas. El lanzador puede reservar zram libre durante la sesión y la libera al salir. Se desactiva con ALIENSTRIKE_ZRAM=0. Si el juego se cierra, adjunta alienstrike/log.txt y alienstrike/reports/ports.log e indica en qué pantalla estabas. Si falla la preparación, incluye alienstrike/reports/instalacion.log.
