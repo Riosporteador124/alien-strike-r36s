@@ -1,5 +1,5 @@
 <h1 align="center">Alien Strike: Blasting the Intruders</h1>
-<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · Run &amp; Gun · R3 · En pruebas</p>
+<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · Run &amp; Gun · R3 · 40–60 FPS</p>
 <p align="center"><a href="https://github.com/Riosporteador124/alien-strike-r36s/releases/tag/r3"><img src="portada.webp" width="760" alt="Alien Strike · Blasting the Intruders · Port de PortsDani para R36S"></a></p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/alien-strike-r36s/releases/download/r3/ALIEN_STRIKE_PC_ADAPTADOR_DANI.zip"><img src="https://img.shields.io/badge/Descargar_R3-ZIP-C33424?style=for-the-badge" alt="Descargar el adaptador R3"></a>
@@ -73,7 +73,7 @@ Si ya preparaste la edición 0.9.7 con R2, haz una copia de seguridad de `aliens
 | R36S y pantallas 4:3 | La escena ocupa toda la pantalla sin recortes. Los elementos se ven más altos que en 16:9. |
 | R36S Max con panel 720 × 720 | Imagen 16:9 centrada, con franjas arriba y abajo. |
 
-El escenario se dibuja a 480 × 270 y la interfaz a 640 × 360 para mejorar la legibilidad. El límite configurado es de **60 FPS**. Pulsa R3 para consultar el rendimiento real durante la partida.
+El escenario se dibuja a 480 × 270 y la interfaz a 640 × 360 para mejorar la legibilidad. Dani reporta un rendimiento de **40–60 FPS** con el límite configurado en 60 FPS. Pulsa R3 para consultar el rendimiento real durante la partida.
 
 La distribución incluye un perfil para RK3326 con Mali 11.7 y ArkOS4Clone 20261008. Quedan por verificar el arranque físico con ese perfil, la preparación completa en consola y las fases posteriores a la primera.
 
